@@ -113,6 +113,6 @@ ___
 
 ### EventsController
 
-• **EventsController**: *DialogEventsController*
+• **EventsController**: [*IDialogEventsController*](../wiki/Interface:%20IDialogEventsController)
 
 Implementation of: DialogInterface.IDialogBelonging.EventsController

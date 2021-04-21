@@ -42,6 +42,7 @@
 - [IConfirmBoxPublicResponse](../wiki/Interface:%20IConfirmBoxPublicResponse)
 - [IConfirmBoxUserConfig](../wiki/Interface:%20IConfirmBoxUserConfig)
 - [IDialogCoreConfig](../wiki/Interface:%20IDialogCoreConfig)
+- [IDialogEventsController](../wiki/Interface:%20IDialogEventsController)
 - [IDialogPublicResponse](../wiki/Interface:%20IDialogPublicResponse)
 - [IDialogUserConfig](../wiki/Interface:%20IDialogUserConfig)
 - [IGlobalToastSettings](../wiki/Interface:%20IGlobalToastSettings)
