@@ -1,1 +1,76 @@
-Welcome to the ngx-awesome-popup wiki!
+# API Documentation - Awesome Popup
+
+## Table of contents
+
+### Observable response after closing popup References
+
+- [IConfirmBoxResponse](../wiki/Home#iconfirmboxresponse)
+- [IDialogResponse](../wiki/Home#idialogresponse)
+- [IToastNotificationResponse](../wiki/Home#itoastnotificationresponse)
+
+### Enumerations
+
+- [ButtonLayoutDisplay](../wiki/Enum:%20ButtonLayoutDisplay)
+- [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
+
+### Popup open Classes
+
+- [ConfirmBoxInitializer](../wiki/Class:%20ConfirmBoxInitializer)
+- [DialogInitializer](../wiki/Class:%20DialogInitializer)
+- [ToastNotificationInitializer](../wiki/Class:%20ToastNotificationInitializer)
+
+### Imports for angular app.module Classes
+
+- [ConfirmBoxConfigModule](../wiki/Class:%20ConfirmBoxConfigModule)
+- [DialogConfigModule](../wiki/Class:%20DialogConfigModule)
+- [NgxAwesomePopupModule](../wiki/Class:%20NgxAwesomePopupModule)
+- [ToastNotificationConfigModule](../wiki/Class:%20ToastNotificationConfigModule)
+
+### Other Classes
+
+- [ButtonMaker](../wiki/Class:%20ButtonMaker)
+
+### child dynamic component data &amp; event controller Classes
+
+- [DialogBelonging](../wiki/Class:%20DialogBelonging)
+
+### Interfaces
+
+- [IButton](../wiki/Interface:%20IButton)
+- [IColorTypes](../wiki/Interface:%20IColorTypes)
+- [IConfirmBoxCoreConfig](../wiki/Interface:%20IConfirmBoxCoreConfig)
+- [IConfirmBoxPublicResponse](../wiki/Interface:%20IConfirmBoxPublicResponse)
+- [IConfirmBoxUserConfig](../wiki/Interface:%20IConfirmBoxUserConfig)
+- [IDialogCoreConfig](../wiki/Interface:%20IDialogCoreConfig)
+- [IDialogPublicResponse](../wiki/Interface:%20IDialogPublicResponse)
+- [IDialogUserConfig](../wiki/Interface:%20IDialogUserConfig)
+- [IGlobalToastSettings](../wiki/Interface:%20IGlobalToastSettings)
+- [IGlobalUserConfig](../wiki/Interface:%20IGlobalUserConfig)
+- [IMessage](../wiki/Interface:%20IMessage)
+- [IToastCoreConfig](../wiki/Interface:%20IToastCoreConfig)
+- [IToastNotificationPublicResponse](../wiki/Interface:%20IToastNotificationPublicResponse)
+- [IToastNotificationUserConfig](../wiki/Interface:%20IToastNotificationUserConfig)
+
+## Observable response after closing popup References
+
+### IConfirmBoxResponse
+
+Renames and exports: [IConfirmBoxPublicResponse](../wiki/Interface:%20IConfirmBoxPublicResponse)
+
+___
+
+### IDialogResponse
+
+Renames and exports: [IDialogPublicResponse](../wiki/Interface:%20IDialogPublicResponse)
+
+___
+
+### IToastNotificationResponse
+
+Renames and exports: [IToastNotificationPublicResponse](../wiki/Interface:%20IToastNotificationPublicResponse)
+
+## Type aliases
+
+### VerticalPosition
+
+Ƭ **VerticalPosition**: ``"left"`` \| ``"center"`` \| ``"right"``
