@@ -4,13 +4,13 @@
 
 ### close
 
-▸ **close**(`_Response?`: IPrivateResponseMerged): *void*
+▸ **close**(`_Payload?`: *any*): *void*
 
 #### Parameters:
 
 | Name | Type |
 | :------ | :------ |
-| `_Response?` | IPrivateResponseMerged |
+| `_Payload?` | *any* |
 
 **Returns:** *void*
 
@@ -53,6 +53,16 @@ ___
 ___
 
 ### setDefaultResponse
+
+▸ **setDefaultResponse**(`_Response`: IPrivateResponseMerged): *void*
+
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `_Response` | IPrivateResponseMerged |
+
+**Returns:** *void*
 
 ▸ **setDefaultResponse**(`_Response`: IPrivateResponseMerged): *void*
 

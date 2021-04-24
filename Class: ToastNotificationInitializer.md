@@ -107,9 +107,9 @@ ___
 
 ___
 
-### setMessage
+### setDispatch
 
-▸ **setMessage**(`_Title`: *string*, `_Description?`: *string*): *void*
+▸ **setDispatch**(`_Title`: *string*, `_Description?`: *string*): *void*
 
 #### Parameters:
 

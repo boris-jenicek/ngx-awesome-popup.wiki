@@ -2,6 +2,12 @@
 
 ## Properties
 
+### AllowHTMLMessage
+
+• `Optional` **AllowHTMLMessage**: *boolean*
+
+___
+
 ### ButtonPosition
 
 • `Optional` **ButtonPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
@@ -20,6 +26,18 @@ ___
 
 ___
 
+### DisableIcon
+
+• `Optional` **DisableIcon**: *boolean*
+
+___
+
+### Dispatch
+
+• `Optional` **Dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
+
+___
+
 ### Height
 
 • `Optional` **Height**: *string*
@@ -31,12 +49,6 @@ ___
 ### LayoutType
 
 • `Optional` **LayoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)
-
-___
-
-### Message
-
-• `Optional` **Message**: [*IMessage*](../wiki/Interface:%20IMessage)
 
 ___
 

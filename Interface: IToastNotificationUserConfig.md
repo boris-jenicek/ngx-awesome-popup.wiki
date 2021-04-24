@@ -8,15 +8,15 @@
 
 ___
 
-### GlobalSettings
+### Dispatch
 
-• `Optional` **GlobalSettings**: [*IGlobalToastSettings*](../wiki/Interface:%20IGlobalToastSettings)
+• `Optional` **Dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
 
 ___
 
-### Message
+### GlobalSettings
 
-• `Optional` **Message**: [*IMessage*](../wiki/Interface:%20IMessage)
+• `Optional` **GlobalSettings**: [*IGlobalToastSettings*](../wiki/Interface:%20IGlobalToastSettings)
 
 ___
 

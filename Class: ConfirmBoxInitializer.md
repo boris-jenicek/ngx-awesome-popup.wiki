@@ -12,8 +12,8 @@ Example:
 // Create the initializer.
 const newConfirmBox = new ConfirmBoxInitializer();
 
-// Set desired message: _Title: string, _Description: string.
-newConfirmBox.setMessage('Are you sure?', 'That action will delete user!');
+// Set desired dispatch: _Title: string, _Description: string.
+newConfirmBox.setDispatch('Are you sure?', 'That action will delete user!');
 
 // Set desired configuration.
 newConfirmBox.setConfig({
@@ -108,9 +108,9 @@ ___
 
 ___
 
-### setMessage
+### setDispatch
 
-▸ **setMessage**(`_Title`: *string*, `_Description?`: *string*): *void*
+▸ **setDispatch**(`_Title`: *string*, `_Description?`: *string*): *void*
 
 #### Parameters:
 

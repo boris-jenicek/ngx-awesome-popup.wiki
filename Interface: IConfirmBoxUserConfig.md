@@ -14,6 +14,6 @@ ___
 
 ___
 
-### Message
+### Dispatch
 
-• `Optional` **Message**: [*IMessage*](../wiki/Interface:%20IMessage)
+• `Optional` **Dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)

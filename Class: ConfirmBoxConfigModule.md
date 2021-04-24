@@ -18,7 +18,7 @@ ConfirmBoxConfigModule.forRoot({
       LayoutType: DialogLayoutDisplay.DANGER,
       ButtonPosition: 'center'
    },
-   Message: {  // Optional default message object.
+   Dispatch: {  // Optional default dispatch object.
       Title: 'Default title',
       Description: 'Default description'
    },
@@ -29,7 +29,7 @@ ConfirmBoxConfigModule.forRoot({
 })
 ```
 * ConfirmBoxCoreConfig: [IConfirmBoxCoreConfig](../wiki/Interface:%20IConfirmBoxCoreConfig)
-* Message: [IMessage](../wiki/Interface:%20IMessage)
+* Dispatch: [IDispatch](../wiki/Interface:%20IDispatch)
 * Buttons: [IButton](../wiki/Interface:%20IButton)
 * ButtonMaker: [ButtonMaker](../wiki/Class:%20ButtonMaker)
 
