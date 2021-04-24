@@ -26,7 +26,7 @@ ToastNotificationConfigModule.forRoot({
    // Optional default dispatch object.
    Dispatch: {
      Title: 'Default title',
-     Description: 'Default description'
+     Message: 'Default message'
   },
   Buttons: [
      new ButtonMaker('Ok', 'ok', ButtonLayoutDisplay.PRIMARY),

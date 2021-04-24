@@ -15,8 +15,8 @@ const newToastNotification = new ToastNotificationInitializer();
 // Set desired Title.
 newToastNotification.setTitle('Warning!');
 
-// Set desired Description.
-newToastNotification.setDescription('Form is not valid!');
+// Set desired Message.
+newToastNotification.setMessage('Form is not valid!');
 
 // Set desired configuration.
 newToastNotification.setConfig({
@@ -93,30 +93,30 @@ ___
 
 ___
 
-### setDescription
-
-▸ **setDescription**(`_Description`: *string*): *void*
-
-#### Parameters:
-
-| Name | Type |
-| :------ | :------ |
-| `_Description` | *string* |
-
-**Returns:** *void*
-
-___
-
 ### setDispatch
 
-▸ **setDispatch**(`_Title`: *string*, `_Description?`: *string*): *void*
+▸ **setDispatch**(`_Title`: *string*, `_Message?`: *string*): *void*
 
 #### Parameters:
 
 | Name | Type | Default value |
 | :------ | :------ | :------ |
 | `_Title` | *string* | - |
-| `_Description` | *string* | null |
+| `_Message` | *string* | null |
+
+**Returns:** *void*
+
+___
+
+### setMessage
+
+▸ **setMessage**(`_Message`: *string*): *void*
+
+#### Parameters:
+
+| Name | Type |
+| :------ | :------ |
+| `_Message` | *string* |
 
 **Returns:** *void*
 

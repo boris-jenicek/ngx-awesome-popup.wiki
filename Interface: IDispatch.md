@@ -2,9 +2,9 @@
 
 ## Properties
 
-### Description
+### Message
 
-• **Description**: *string*
+• **Message**: *string*
 
 ___
 

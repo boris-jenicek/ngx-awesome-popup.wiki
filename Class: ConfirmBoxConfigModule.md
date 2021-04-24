@@ -1,7 +1,7 @@
 # Class: ConfirmBoxConfigModule
 
 This is the module that ignites Confirm box dialog, its purpose is to show popup in a
-small dialog window in the middle of the screen. User can provide title, description and include buttons.
+small dialog window in the middle of the screen. User can provide title, message and include buttons.
 Confirm box is available in predefined layout types (enums): [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay).
 
 It is crucial for user to add this module in angular.app imports.
@@ -20,7 +20,7 @@ ConfirmBoxConfigModule.forRoot({
    },
    Dispatch: {  // Optional default dispatch object.
       Title: 'Default title',
-      Description: 'Default description'
+      Message: 'Default message'
    },
    Buttons     : [
       new ButtonMaker('Ok', 'ok', ButtonLayoutDisplay.PRIMARY),
