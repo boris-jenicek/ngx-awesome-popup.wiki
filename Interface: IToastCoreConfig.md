@@ -50,22 +50,36 @@ ___
 
 ___
 
-### Height
-
-• `Optional` **Height**: *string*
-
-Fixed popup height
-
-___
-
 ### LayoutType
 
 • `Optional` **LayoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)
 
 ___
 
-### Width
+### OpenInElementID
 
-• `Optional` **Width**: *string*
+• `Optional` **OpenInElementID**: *string*
 
-Fixed popup width
+___
+
+### ProgressBar
+
+• `Optional` **ProgressBar**: [*ToastProgressBarEnum*](../wiki/Enum:%20ToastProgressBarEnum)
+
+___
+
+### TextPosition
+
+• `Optional` **TextPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
+
+___
+
+### ToastPosition
+
+• `Optional` **ToastPosition**: [*ToastPositionEnum*](../wiki/Enum:%20ToastPositionEnum)
+
+___
+
+### ToastUserViewType
+
+• `Optional` **ToastUserViewType**: [*ToastUserViewTypeEnum*](../wiki/Enum:%20ToastUserViewTypeEnum)

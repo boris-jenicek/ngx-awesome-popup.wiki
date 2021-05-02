@@ -5,6 +5,9 @@
 
 - [ButtonLayoutDisplay](../wiki/Enum:%20ButtonLayoutDisplay)
 - [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
+- [ToastPositionEnum](../wiki/Enum:%20ToastPositionEnum)
+- [ToastProgressBarEnum](../wiki/Enum:%20ToastProgressBarEnum)
+- [ToastUserViewTypeEnum](../wiki/Enum:%20ToastUserViewTypeEnum)
 
 ### Classes
 
@@ -15,6 +18,8 @@
 - [DialogConfigModule](../wiki/Class:%20DialogConfigModule)
 - [DialogInitializer](../wiki/Class:%20DialogInitializer)
 - [NgxAwesomePopupModule](../wiki/Class:%20NgxAwesomePopupModule)
+- [ResetGlobalConfig](../wiki/Class:%20ResetGlobalConfig)
+- [ResetToastGlobalSettings](../wiki/Class:%20ResetToastGlobalSettings)
 - [ToastNotificationConfigModule](../wiki/Class:%20ToastNotificationConfigModule)
 - [ToastNotificationInitializer](../wiki/Class:%20ToastNotificationInitializer)
 

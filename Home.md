@@ -12,6 +12,9 @@
 
 - [ButtonLayoutDisplay](../wiki/Enum:%20ButtonLayoutDisplay)
 - [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
+- [ToastPositionEnum](../wiki/Enum:%20ToastPositionEnum)
+- [ToastProgressBarEnum](../wiki/Enum:%20ToastProgressBarEnum)
+- [ToastUserViewTypeEnum](../wiki/Enum:%20ToastUserViewTypeEnum)
 
 ### Popup open Classes
 
@@ -29,6 +32,8 @@
 ### Other Classes
 
 - [ButtonMaker](../wiki/Class:%20ButtonMaker)
+- [ResetGlobalConfig](../wiki/Class:%20ResetGlobalConfig)
+- [ResetToastGlobalSettings](../wiki/Class:%20ResetToastGlobalSettings)
 
 ### child dynamic component data &amp; event controller Classes
 
