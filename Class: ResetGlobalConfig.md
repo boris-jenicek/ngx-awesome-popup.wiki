@@ -1,7 +1,7 @@
 # Class: ResetGlobalConfig
 
 ```typescript
-// Instantiate config object as example below to change global settings on-fly it takes [IGlobalUserConfig](../wiki/Interface:%20IGlobalUserConfig)
+// Instantiate config object as example below to change global settings on-fly it takes IGlobalUserConfig
 as the argument.
 new ResetGlobalConfig({
     ColorList: {
