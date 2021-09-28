@@ -17,6 +17,12 @@ const dialogCoreConfig = {
  }
 ```
 
+## Hierarchy
+
+* *ISizes*
+
+  ↳ **IDialogCoreConfig**
+
 ## Properties
 
 ### ButtonPosition
@@ -31,11 +37,31 @@ ___
 
 ___
 
+### EscapeKeyClose
+
+• `Optional` **EscapeKeyClose**: *boolean*
+
+___
+
+### FullScreen
+
+• `Optional` **FullScreen**: *boolean*
+
+Inherited from: GlobalInterface.ISizes.FullScreen
+
+___
+
 ### Height
 
 • `Optional` **Height**: *string*
 
-Fixed popup height
+Inherited from: GlobalInterface.ISizes.Height
+
+___
+
+### HideScrollbar
+
+• `Optional` **HideScrollbar**: *boolean*
 
 ___
 
@@ -51,8 +77,40 @@ ___
 
 ___
 
+### MaxHeight
+
+• `Optional` **MaxHeight**: *string*
+
+Inherited from: GlobalInterface.ISizes.MaxHeight
+
+___
+
+### MaxWidth
+
+• `Optional` **MaxWidth**: *string*
+
+Inherited from: GlobalInterface.ISizes.MaxWidth
+
+___
+
+### MinHeight
+
+• `Optional` **MinHeight**: *string*
+
+Inherited from: GlobalInterface.ISizes.MinHeight
+
+___
+
+### MinWidth
+
+• `Optional` **MinWidth**: *string*
+
+Inherited from: GlobalInterface.ISizes.MinWidth
+
+___
+
 ### Width
 
 • `Optional` **Width**: *string*
 
-Fixed popup width
+Inherited from: GlobalInterface.ISizes.Width
