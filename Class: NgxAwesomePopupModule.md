@@ -23,14 +23,13 @@ NgxAwesomePopupModule.forRoot({
 
 ### constructor
 
-\+ **new NgxAwesomePopupModule**(`injector`: *Injector*, `gConfigService`: *GlobalConfigService*): [*NgxAwesomePopupModule*](../wiki/Class:%20NgxAwesomePopupModule)
+\+ **new NgxAwesomePopupModule**(`injector`: *Injector*): [*NgxAwesomePopupModule*](../wiki/Class:%20NgxAwesomePopupModule)
 
 #### Parameters:
 
 | Name | Type |
 | :------ | :------ |
 | `injector` | *Injector* |
-| `gConfigService` | *GlobalConfigService* |
 
 **Returns:** [*NgxAwesomePopupModule*](../wiki/Class:%20NgxAwesomePopupModule)
 

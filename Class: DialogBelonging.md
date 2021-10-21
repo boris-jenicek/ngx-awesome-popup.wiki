@@ -18,8 +18,7 @@ export class CupComponent implements OnInit, OnDestroy {
 
    subscriptions: Subscription[] = [];
 
-   constructor(private dialogBelonging: DialogBelonging) {
-   }
+   constructor(@Inject('dialogBelonging') private dialogBelonging: DialogBelonging) {}
 
    ngOnInit(): void {
    console.log(this.dialogBelonging);
@@ -87,7 +86,7 @@ Overrides: DialogSettings.constructor
 
 • **Buttons**: [*IButton*](../wiki/Interface:%20IButton)[]= []
 
-Implementation of: DialogInterface.IDialogBelonging.Buttons
+Implementation of: IDialogBelonging.Buttons
 
 Inherited from: DialogSettings.Buttons
 
@@ -97,7 +96,7 @@ ___
 
 • **CustomData**: CustomData
 
-Implementation of: DialogInterface.IDialogBelonging.CustomData
+Implementation of: IDialogBelonging.CustomData
 
 ___
 
@@ -105,7 +104,7 @@ ___
 
 • **DialogCoreConfig**: [*IDialogCoreConfig*](../wiki/Interface:%20IDialogCoreConfig)
 
-Implementation of: DialogInterface.IDialogBelonging.DialogCoreConfig
+Implementation of: IDialogBelonging.DialogCoreConfig
 
 Inherited from: DialogSettings.DialogCoreConfig
 
@@ -115,4 +114,4 @@ ___
 
 • **EventsController**: [*IDialogEventsController*](../wiki/Interface:%20IDialogEventsController)
 
-Implementation of: DialogInterface.IDialogBelonging.EventsController
+Implementation of: IDialogBelonging.EventsController
