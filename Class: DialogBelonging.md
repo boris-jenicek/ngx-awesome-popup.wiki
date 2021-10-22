@@ -10,20 +10,20 @@ Example:
 ```typescript
 import {DialogBelonging} from 'ngx-awesome-popup';
 @Component({
-   selector   : 'app-cup',
-   templateUrl: './cup.component.html',
-   styleUrls  : ['./cup.component.scss']
+   selector   : 'app-dynamic',
+   templateUrl: './dynamic.component.html',
+   styleUrls  : ['./dynamic.component.scss']
 })
-export class CupComponent implements OnInit, OnDestroy {
+export class DynamicComponent implements OnInit, OnDestroy {
 
-   subscriptions: Subscription[] = [];
+   subscriptions: Subscription = new Subscription();
 
    constructor(@Inject('dialogBelonging') private dialogBelonging: DialogBelonging) {}
 
    ngOnInit(): void {
    console.log(this.dialogBelonging);
 
-       this.subscriptions.push(
+       this.subscriptions.add(
            this.dialogBelonging.EventsController.onButtonClick$.subscribe((_Button) => {
            if (_Button.ID === 'ok') {
                // Do some logic and close popup.
@@ -44,7 +44,7 @@ export class CupComponent implements OnInit, OnDestroy {
 
 ngOnDestroy(): void {
 // Close all subscriptions.
-this.subscriptions.forEach(sub => sub.unsubscribe());
+this.subscriptions.unsubscribe();
 }
 ```
 
