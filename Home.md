@@ -10,8 +10,10 @@
 
 ### Enumerations
 
+- [AppearanceAnimation](../wiki/Enum:%20AppearanceAnimation)
 - [ButtonLayoutDisplay](../wiki/Enum:%20ButtonLayoutDisplay)
 - [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
+- [DisappearanceAnimation](../wiki/Enum:%20DisappearanceAnimation)
 - [ToastPositionEnum](../wiki/Enum:%20ToastPositionEnum)
 - [ToastProgressBarEnum](../wiki/Enum:%20ToastProgressBarEnum)
 - [ToastUserViewTypeEnum](../wiki/Enum:%20ToastUserViewTypeEnum)

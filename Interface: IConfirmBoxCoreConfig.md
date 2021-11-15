@@ -8,6 +8,18 @@
 
 ___
 
+### AnimationIn
+
+• `Optional` **AnimationIn**: [*AppearanceAnimation*](../wiki/Enum:%20AppearanceAnimation)
+
+___
+
+### AnimationOut
+
+• `Optional` **AnimationOut**: [*DisappearanceAnimation*](../wiki/Enum:%20DisappearanceAnimation)
+
+___
+
 ### ButtonPosition
 
 • `Optional` **ButtonPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
