@@ -1,19 +1,6 @@
 # Enumeration: AppearanceAnimation
 
-```
 ## Choose between many appearing animations that are available
-BOUNCE_IN
-SWING
-ZOOM_IN
-ZOOM_IN_ROTATE
-ELASTIC
-JELLO
-FADE_IN
-SLIDE_IN_UP
-SLIDE_IN_DOWN
-SLIDE_IN_LEFT
-SLIDE_IN_RIGHT
-NONE // use thus value for disabling the animations
 
 ## Enumeration members
 
