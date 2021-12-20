@@ -4,7 +4,7 @@
 // Instantiate toast global config object as example below to change global settings on-fly it takes IGlobalToastSettings
 as the argument.
 new ResetToastGlobalSettings({
-    AllowedNotificationsAtOnce: 2
+    allowedNotificationsAtOnce: 2
 })
 ```
 

@@ -8,20 +8,20 @@
 
 ## Properties
 
-### ClickedButtonID
+### clickedButtonID
 
-• **ClickedButtonID**: *string*
+• **clickedButtonID**: *string*
 
 ___
 
-### Payload
+### payload
 
-• **Payload**: ResponsePayload
+• **payload**: ResponsePayload
 
 Generic property type, accept expected payload from dynamic child component.
 
 ___
 
-### Success
+### success
 
-• **Success**: *boolean*
+• **success**: *boolean*

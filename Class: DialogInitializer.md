@@ -12,7 +12,7 @@ it will override default configuration from app.module.
 
 Example:
 ```typescript
- import {DialogInitializer, DialogLayoutDisplay, ButtonMaker, ButtonLayoutDisplay} from 'ngx-awesome-popup';<
+ import {DialogInitializer, DialogLayoutDisplay, ButtonMaker, ButtonLayoutDisplay} from 'ngx-awesome-popup';
  import {DynamicComponent} from './dynamic/dynamic.component';
 
  const newDialogPopup = new DialogInitializer(DynamicComponent); // Any Angular component.
@@ -22,22 +22,22 @@ Example:
 
  // Local config settings IDialogCoreConfig.
  newDialogPopup.setConfig({
-     LayoutType: DialogLayoutDisplay.INFO, // SUCCESS | INFO | NONE | DANGER | WARNING
-     Height: '500px',  // optional
-     // MaxHeight: '600px',  // optional
-     // MinHeight: '200px',  // optional
-     // Width: '500px', // optional
-     // MaxWidth: '600px', // optional
-     // MinWidth: '200px', // optional
-     // HideScrollbar: true, // optional, default is false
-     // FullScreen: true, // optional, default is false
-     // EscapeKeyClose: true, // optional, default is false
-     // ButtonPosition: "left", // optional, default is "right"
-     // LoaderComponent: Any Angular component,
-     // CustomStyles: {
-     //     ButtonSectionCSS: 'background: #333',
-     //     ButtonCSS: 'font-size: 30px;',
-     //     WrapperCSS: 'background: #333;'
+     layoutType: DialogLayoutDisplay.INFO, // SUCCESS | INFO | NONE | DANGER | WARNING
+     height: '500px',  // optional
+     // maxHeight: '600px',  // optional
+     // minHeight: '200px',  // optional
+     // width: '500px', // optional
+     // maxWidth: '600px', // optional
+     // minWidth: '200px', // optional
+     // hideScrollbar: true, // optional, default is false
+     // fullScreen: true, // optional, default is false
+     // escapeKeyClose: true, // optional, default is false
+     // buttonPosition: "left", // optional, default is "right"
+     // loaderComponent: Any Angular component,
+     // customStyles: {
+     //     buttonSectionCSS: 'background: #333',
+     //     buttonCSS: 'font-size: 30px;',
+     //     wrapperCSS: 'background: #333;'
      //   }
   });
 
@@ -53,7 +53,7 @@ Example:
       });
 ```
 * IDialogCoreConfig: [IDialogCoreConfig](../wiki/Interface:%20IDialogCoreConfig)
-* LayoutType: [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
+* layoutType: [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
 * ButtonLayoutDisplay: [ButtonLayoutDisplay](../wiki/Enum:%20ButtonLayoutDisplay)
 * ButtonMaker: [ButtonMaker](../wiki/Class:%20ButtonMaker)
 * IDialogPublicResponse: [IDialogPublicResponse](../wiki/Interface:%20IDialogPublicResponse)

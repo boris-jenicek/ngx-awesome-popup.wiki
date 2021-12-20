@@ -2,12 +2,12 @@
 
 ## Properties
 
-### Message
+### message
 
-• **Message**: *string*
+• **message**: *string*
 
 ___
 
-### Title
+### title
 
-• **Title**: *string*
+• **title**: *string*

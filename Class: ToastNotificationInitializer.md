@@ -20,7 +20,7 @@ newToastNotification.setMessage('Form is not valid!');
 
 // Set desired configuration.
 newToastNotification.setConfig({
-     LayoutType: DialogLayoutDisplay.WARNING
+     layoutType: DialogLayoutDisplay.WARNING
   });
 
 // Open a ToastNotification.
@@ -29,7 +29,7 @@ newConfirmBox.openConfirmBox$().subscribe(resp => {
  });
 ```
 * IToastCoreConfig: [IToastCoreConfig](../wiki/Interface:%20IToastCoreConfig)
-* LayoutType: [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
+* layoutType: [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
 * IToastNotificationPublicResponse: [IToastNotificationPublicResponse](../wiki/Interface:%20IToastNotificationPublicResponse)
 
 ## Constructors

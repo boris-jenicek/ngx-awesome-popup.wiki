@@ -4,15 +4,15 @@
 // Instantiate config object as example below to change global settings on-fly it takes IGlobalUserConfig
 as the argument.
 new ResetGlobalConfig({
-    ColorList: {
-           Primary  : '#ff9e00', // optional shade of the overlay color
-           Secondary: '#989ea5', // optional
-           Info     : '#2f8ee5', // optional
-           Success  : '#3caea3', // optional
-           Warning  : '#ffc107', // optional
-           Danger   : '#e46464', // optional
-           Light    : '#fbfbfb', // optional
-           Dark     : '#343a40'  // optional
+    colorList: {
+           primary  : '#ff9e00', // optional shade of the overlay color
+           secondary: '#989ea5', // optional
+           info     : '#2f8ee5', // optional
+           success  : '#3caea3', // optional
+           warning  : '#ffc107', // optional
+           danger   : '#e46464', // optional
+           light    : '#fbfbfb', // optional
+           dark     : '#343a40'  // optional
           }
 })
 ```

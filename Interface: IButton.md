@@ -7,8 +7,8 @@ Example:
 // Custom button object.
 const button = {
        ID         : 'confirm_btn',
-       Label:     : 'Confirm'
-       LayoutType : ButtonLayoutDisplay.SUCCESS
+       label:     : 'Confirm'
+       layoutType : ButtonLayoutDisplay.SUCCESS
  }
 // Or instantiated with ButtonMaker class
 const button2 = new ButtonMaker('Confirm', 'confirm_btn', ButtonLayoutDisplay.SUCCESS)
@@ -27,12 +27,12 @@ const button2 = new ButtonMaker('Confirm', 'confirm_btn', ButtonLayoutDisplay.SU
 
 ___
 
-### Label
+### label
 
-• **Label**: *string*
+• **label**: *string*
 
 ___
 
-### LayoutType
+### layoutType
 
-• **LayoutType**: [*ButtonLayoutDisplay*](../wiki/Enum:%20ButtonLayoutDisplay)
+• **layoutType**: [*ButtonLayoutDisplay*](../wiki/Enum:%20ButtonLayoutDisplay)

@@ -10,15 +10,15 @@
 
 ### constructor
 
-\+ **new ButtonMaker**(`Label`: *string*, `ID`: *string*, `LayoutType?`: [*ButtonLayoutDisplay*](../wiki/Enum:%20ButtonLayoutDisplay)): [*ButtonMaker*](../wiki/Class:%20ButtonMaker)
+\+ **new ButtonMaker**(`label`: *string*, `ID`: *string*, `layoutType?`: [*ButtonLayoutDisplay*](../wiki/Enum:%20ButtonLayoutDisplay)): [*ButtonMaker*](../wiki/Class:%20ButtonMaker)
 
 #### Parameters:
 
 | Name | Type |
 | :------ | :------ |
-| `Label` | *string* |
+| `label` | *string* |
 | `ID` | *string* |
-| `LayoutType` | [*ButtonLayoutDisplay*](../wiki/Enum:%20ButtonLayoutDisplay) |
+| `layoutType` | [*ButtonLayoutDisplay*](../wiki/Enum:%20ButtonLayoutDisplay) |
 
 **Returns:** [*ButtonMaker*](../wiki/Class:%20ButtonMaker)
 
@@ -32,16 +32,16 @@ Implementation of: [IButton](../wiki/Interface:%20IButton).[ID](../wiki/Interfac
 
 ___
 
-### Label
+### label
 
-• **Label**: *string*
+• **label**: *string*
 
-Implementation of: [IButton](../wiki/Interface:%20IButton).[Label](../wiki/Interface:%20IButton#label)
+Implementation of: [IButton](../wiki/Interface:%20IButton).[label](../wiki/Interface:%20IButton#label)
 
 ___
 
-### LayoutType
+### layoutType
 
-• **LayoutType**: [*ButtonLayoutDisplay*](../wiki/Enum:%20ButtonLayoutDisplay)
+• **layoutType**: [*ButtonLayoutDisplay*](../wiki/Enum:%20ButtonLayoutDisplay)
 
-Implementation of: [IButton](../wiki/Interface:%20IButton).[LayoutType](../wiki/Interface:%20IButton#layouttype)
+Implementation of: [IButton](../wiki/Interface:%20IButton).[layoutType](../wiki/Interface:%20IButton#layouttype)

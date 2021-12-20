@@ -2,76 +2,76 @@
 
 ## Properties
 
-### AllowHTMLMessage
+### allowHtmlMessage
 
-• `Optional` **AllowHTMLMessage**: *boolean*
-
-___
-
-### AnimationIn
-
-• `Optional` **AnimationIn**: [*AppearanceAnimation*](../wiki/Enum:%20AppearanceAnimation)
+• `Optional` **allowHtmlMessage**: *boolean*
 
 ___
 
-### AnimationOut
+### animationIn
 
-• `Optional` **AnimationOut**: [*DisappearanceAnimation*](../wiki/Enum:%20DisappearanceAnimation)
-
-___
-
-### ButtonPosition
-
-• `Optional` **ButtonPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
+• `Optional` **animationIn**: [*AppearanceAnimation*](../wiki/Enum:%20AppearanceAnimation)
 
 ___
 
-### ConfirmLabel
+### animationOut
 
-• `Optional` **ConfirmLabel**: *string*
-
-___
-
-### CustomStyles
-
-• `Optional` **CustomStyles**: IConfirmBoxCustomStyles
+• `Optional` **animationOut**: [*DisappearanceAnimation*](../wiki/Enum:%20DisappearanceAnimation)
 
 ___
 
-### DeclineLabel
+### buttonPosition
 
-• `Optional` **DeclineLabel**: *string*
-
-___
-
-### DisableIcon
-
-• `Optional` **DisableIcon**: *boolean*
+• `Optional` **buttonPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
 
 ___
 
-### Dispatch
+### confirmLabel
 
-• `Optional` **Dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
+• `Optional` **confirmLabel**: *string*
 
 ___
 
-### Height
+### customStyles
 
-• `Optional` **Height**: *string*
+• `Optional` **customStyles**: IConfirmBoxCustomStyles
+
+___
+
+### declineLabel
+
+• `Optional` **declineLabel**: *string*
+
+___
+
+### disableIcon
+
+• `Optional` **disableIcon**: *boolean*
+
+___
+
+### dispatch
+
+• `Optional` **dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
+
+___
+
+### height
+
+• `Optional` **height**: *string*
 
 Fixed popup height
 
 ___
 
-### LayoutType
+### layoutType
 
-• `Optional` **LayoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)
+• `Optional` **layoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)
 
 ___
 
-### Width
+### width
 
-• `Optional` **Width**: *string*
+• `Optional` **width**: *string*
 
 Fixed popup width

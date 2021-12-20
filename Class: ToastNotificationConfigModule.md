@@ -14,46 +14,46 @@ Example:
 ```typescript
 // app.module imports:
 ToastNotificationConfigModule.forRoot({
-   ToastCoreConfig: {
+   toastCoreConfig: {
       // AutoClose it will be ignored if buttons are included.
-      AutoCloseDelay: 3000 // milliseconds, optional set 0 to never expires
-      TextPosition: 'right', // optional ' center', 'left', 'right'
-      LayoutType: DialogLayoutDisplay.SUCCESS, // SUCCESS | INFO | NONE | DANGER | WARNING
-      ProgressBar: ToastProgressBarEnum.INCREASE, // INCREASE | DECREASE | NONE
-      ToastUserViewType: ToastUserViewTypeEnum.SIMPLE, // STANDARD | SIMPLE
-      AnimationIn: AppearanceAnimation.BOUNCE_IN, // BOUNCE_IN | SWING | ZOOM_IN | ZOOM_IN_ROTATE | ELASTIC | JELLO | FADE_IN | SLIDE_IN_UP | SLIDE_IN_DOWN | SLIDE_IN_LEFT | SLIDE_IN_RIGHT | NONE
-      AnimationOut: DisappearanceAnimation.BOUNCE_OUT, // BOUNCE_OUT | ZOOM_OUT | ZOOM_OUT_WIND | ZOOM_OUT_ROTATE | FLIP_OUT | SLIDE_OUT_UP | SLIDE_OUT_DOWN | SLIDE_OUT_LEFT | SLIDE_OUT_RIGHT | NONE
-      ToastPosition: ToastPositionEnum.TOP_RIGHT,  // TOP_LEFT | TOP_CENTER | TOP_RIGHT | TOP_FULL_WIDTH | BOTTOM_LEFT | BOTTOM_CENTER | BOTTOM_RIGHT | BOTTOM_FULL_WIDTH
-      AllowHTMLMessage: true,  // default false
-      DisableIcon: true, // default false
-      ButtonPosition: 'right', / / optional ' center', 'left', 'right'
-      CustomStyles: {
-          TitleCSS: 'background: rgba(0,0,0 .7); font-size: 20px; padding: 20px',
-          ButtonSectionCSS: 'background: #333',
-          ButtonCSS: 'font-size: 14px;',
-          TextCSS: 'color: #ddd; font-size: 16px; background: #333;'
+      autoCloseDelay: 3000, // milliseconds, optional set 0 to never expires
+      textPosition: 'right', // optional ' center', 'left', 'right'
+      layoutType: DialogLayoutDisplay.SUCCESS, // SUCCESS | INFO | NONE | DANGER | WARNING
+      progressBar: ToastProgressBarEnum.INCREASE, // INCREASE | DECREASE | NONE
+      toastUserViewType: ToastUserViewTypeEnum.SIMPLE, // STANDARD | SIMPLE
+      animationIn: AppearanceAnimation.BOUNCE_IN, // BOUNCE_IN | SWING | ZOOM_IN | ZOOM_IN_ROTATE | ELASTIC | JELLO | FADE_IN | SLIDE_IN_UP | SLIDE_IN_DOWN | SLIDE_IN_LEFT | SLIDE_IN_RIGHT | NONE
+      animationOut: DisappearanceAnimation.BOUNCE_OUT, // BOUNCE_OUT | ZOOM_OUT | ZOOM_OUT_WIND | ZOOM_OUT_ROTATE | FLIP_OUT | SLIDE_OUT_UP | SLIDE_OUT_DOWN | SLIDE_OUT_LEFT | SLIDE_OUT_RIGHT | NONE
+      toastPosition: ToastPositionEnum.TOP_RIGHT,  // TOP_LEFT | TOP_CENTER | TOP_RIGHT | TOP_FULL_WIDTH | BOTTOM_LEFT | BOTTOM_CENTER | BOTTOM_RIGHT | BOTTOM_FULL_WIDTH
+      allowHtmlMessage: true,  // default false
+      disableIcon: true, // default false
+      buttonPosition: 'right', // optional ' center', 'left', 'right'
+      customStyles: {
+          titleCSS: 'background: rgba(0,0,0, .7); font-size: 20px; padding: 20px',
+          buttonSectionCSS: 'background: #333',
+          buttonCSS: 'font-size: 14px;',
+          textCSS: 'color: #ddd; font-size: 16px; background: #333;'
         }
    },
-   GlobalSettings: {
+   globalSettings: {
       // The number of toast notifications that can be shown at once.
-      AllowedNotificationsAtOnce: 4
+      allowedNotificationsAtOnce: 4
    },
    // Optional default dispatch object.
-   Dispatch: {
-     Title: 'Default title',
-     Message: 'Default message'
+   dispatch: {
+     title: 'Default title',
+     message: 'Default message'
   },
   // optional predefined custom default buttons
-  Buttons: [
+  buttons: [
      new ButtonMaker('Ok', 'ok', ButtonLayoutDisplay.PRIMARY),
      new ButtonMaker('Cancel', 'cancel', ButtonLayoutDisplay.SECONDARY)
   ]
 })
 ```
-* ToastCoreConfig: [IToastCoreConfig](../wiki/Interface:%20IToastCoreConfig)
-* GlobalSettings: [IGlobalToastSettings](../wiki/Interface:%20IGlobalToastSettings)
-* Dispatch: [IDispatch](../wiki/Interface:%20IDispatch)
-* Buttons: [IButton](../wiki/Interface:%20IButton)
+* toastCoreConfig: [IToastCoreConfig](../wiki/Interface:%20IToastCoreConfig)
+* globalSettings: [IGlobalToastSettings](../wiki/Interface:%20IGlobalToastSettings)
+* dispatch: [IDispatch](../wiki/Interface:%20IDispatch)
+* buttons: [IButton](../wiki/Interface:%20IButton)
 * ButtonMaker: [ButtonMaker](../wiki/Class:%20ButtonMaker)
 
 ## Constructors

@@ -4,12 +4,12 @@ Check interface of properties.
 
 ## Properties
 
-### Buttons
+### buttons
 
-• `Optional` **Buttons**: [*IButton*](../wiki/Interface:%20IButton)[]
+• `Optional` **buttons**: [*IButton*](../wiki/Interface:%20IButton)[]
 
 ___
 
-### DialogCoreConfig
+### dialogCoreConfig
 
-• `Optional` **DialogCoreConfig**: [*IDialogCoreConfig*](../wiki/Interface:%20IDialogCoreConfig)
+• `Optional` **dialogCoreConfig**: [*IDialogCoreConfig*](../wiki/Interface:%20IDialogCoreConfig)

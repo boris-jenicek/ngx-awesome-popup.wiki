@@ -6,24 +6,24 @@ Example:
 ```typescript
 // Dialog core config object example.
 const dialogCoreConfig = {
-    DialogCoreConfig: {
-       Width          : '500px',
-       // MinWidth       : '300px',
-       // MaxWidth       : '700px',
-       Height         : '500px',
-       // MinHeight      : '100vh',
-       // MaxHeight      : '100px',
-       HideScrollbar  : true,
-       EscapeKeyClose : true,
-       // FullScreen : true,
-       ButtonPosition : 'right',
-       LayoutType: DialogLayoutDisplay.INFO,
-       // LoaderComponent: // Any Angular component class name can be included as a loader.
-       DisplayLoader: false, // This will override LoaderComponent.
-       CustomStyles: {
-          ButtonSectionCSS: 'background: #333',
-          ButtonCSS: 'font-size: 30px;',
-          WrapperCSS: 'background: #333;'
+    dialogCoreConfig: {
+       width          : '500px',
+       // minWidth       : '300px',
+       // maxWidth       : '700px',
+       height         : '500px',
+       // minHeight      : '100vh',
+       // maxHeight      : '100px',
+       hideScrollbar  : true,
+       escapeKeyClose : true,
+       // fullScreen : true,
+       buttonPosition : 'right',
+       layoutType: DialogLayoutDisplay.INFO,
+       // loaderComponent: // Any Angular component class name can be included as a loader.
+       displayLoader: false, // This will override LoaderComponent.
+       customStyles: {
+          buttonSectionCss: 'background: #333',
+          buttonCss: 'font-size: 30px;',
+          wrapperCss: 'background: #333;'
         }
     }
  }
@@ -37,110 +37,110 @@ const dialogCoreConfig = {
 
 ## Properties
 
-### AnimationIn
+### animationIn
 
-• `Optional` **AnimationIn**: [*AppearanceAnimation*](../wiki/Enum:%20AppearanceAnimation)
-
-___
-
-### AnimationOut
-
-• `Optional` **AnimationOut**: [*DisappearanceAnimation*](../wiki/Enum:%20DisappearanceAnimation)
+• `Optional` **animationIn**: [*AppearanceAnimation*](../wiki/Enum:%20AppearanceAnimation)
 
 ___
 
-### ButtonPosition
+### animationOut
 
-• `Optional` **ButtonPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
-
-___
-
-### CustomStyles
-
-• `Optional` **CustomStyles**: IDialogCustomStyles
+• `Optional` **animationOut**: [*DisappearanceAnimation*](../wiki/Enum:%20DisappearanceAnimation)
 
 ___
 
-### DisplayLoader
+### buttonPosition
 
-• `Optional` **DisplayLoader**: *boolean*
-
-___
-
-### EscapeKeyClose
-
-• `Optional` **EscapeKeyClose**: *boolean*
+• `Optional` **buttonPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
 
 ___
 
-### FullScreen
+### customStyles
 
-• `Optional` **FullScreen**: *boolean*
-
-Inherited from: ISizes.FullScreen
+• `Optional` **customStyles**: IDialogCustomStyles
 
 ___
 
-### Height
+### displayLoader
 
-• `Optional` **Height**: *string*
-
-Inherited from: ISizes.Height
+• `Optional` **displayLoader**: *boolean*
 
 ___
 
-### HideScrollbar
+### escapeKeyClose
 
-• `Optional` **HideScrollbar**: *boolean*
-
-___
-
-### LayoutType
-
-• `Optional` **LayoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)
+• `Optional` **escapeKeyClose**: *boolean*
 
 ___
 
-### LoaderComponent
+### fullScreen
 
-• `Optional` **LoaderComponent**: *Type*<any\>
+• `Optional` **fullScreen**: *boolean*
 
-___
-
-### MaxHeight
-
-• `Optional` **MaxHeight**: *string*
-
-Inherited from: ISizes.MaxHeight
+Inherited from: ISizes.fullScreen
 
 ___
 
-### MaxWidth
+### height
 
-• `Optional` **MaxWidth**: *string*
+• `Optional` **height**: *string*
 
-Inherited from: ISizes.MaxWidth
-
-___
-
-### MinHeight
-
-• `Optional` **MinHeight**: *string*
-
-Inherited from: ISizes.MinHeight
+Inherited from: ISizes.height
 
 ___
 
-### MinWidth
+### hideScrollbar
 
-• `Optional` **MinWidth**: *string*
-
-Inherited from: ISizes.MinWidth
+• `Optional` **hideScrollbar**: *boolean*
 
 ___
 
-### Width
+### layoutType
 
-• `Optional` **Width**: *string*
+• `Optional` **layoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)
 
-Inherited from: ISizes.Width
+___
+
+### loaderComponent
+
+• `Optional` **loaderComponent**: *Type*<any\>
+
+___
+
+### maxHeight
+
+• `Optional` **maxHeight**: *string*
+
+Inherited from: ISizes.maxHeight
+
+___
+
+### maxWidth
+
+• `Optional` **maxWidth**: *string*
+
+Inherited from: ISizes.maxWidth
+
+___
+
+### minHeight
+
+• `Optional` **minHeight**: *string*
+
+Inherited from: ISizes.minHeight
+
+___
+
+### minWidth
+
+• `Optional` **minWidth**: *string*
+
+Inherited from: ISizes.minWidth
+
+___
+
+### width
+
+• `Optional` **width**: *string*
+
+Inherited from: ISizes.width

@@ -2,18 +2,18 @@
 
 ## Properties
 
-### Buttons
+### buttons
 
-• `Optional` **Buttons**: [*IButton*](../wiki/Interface:%20IButton)[]
-
-___
-
-### ConfirmBoxCoreConfig
-
-• `Optional` **ConfirmBoxCoreConfig**: [*IConfirmBoxCoreConfig*](../wiki/Interface:%20IConfirmBoxCoreConfig)
+• `Optional` **buttons**: [*IButton*](../wiki/Interface:%20IButton)[]
 
 ___
 
-### Dispatch
+### confirmBoxCoreConfig
 
-• `Optional` **Dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
+• `Optional` **confirmBoxCoreConfig**: [*IConfirmBoxCoreConfig*](../wiki/Interface:%20IConfirmBoxCoreConfig)
+
+___
+
+### dispatch
+
+• `Optional` **dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)

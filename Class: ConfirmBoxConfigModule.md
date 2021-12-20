@@ -14,37 +14,37 @@ Example:
 ```typescript
 // app.module imports:
 ConfirmBoxConfigModule.forRoot({
-   ConfirmBoxCoreConfig: {
-      Width: '700px',
-      LayoutType: DialogLayoutDisplay.DANGER,
-      ButtonPosition: 'center', // optional ' center', 'left', 'right'
-      LayoutType: DialogLayoutDisplay.SUCCESS, // SUCCESS | INFO | NONE | DANGER | WARNING
-      AnimationIn: AppearanceAnimation.BOUNCE_IN, // BOUNCE_IN | SWING | ZOOM_IN | ZOOM_IN_ROTATE | ELASTIC | JELLO | FADE_IN | SLIDE_IN_UP | SLIDE_IN_DOWN | SLIDE_IN_LEFT | SLIDE_IN_RIGHT | NONE
-      AnimationOut: DisappearanceAnimation.BOUNCE_OUT, // BOUNCE_OUT | ZOOM_OUT | ZOOM_OUT_WIND | ZOOM_OUT_ROTATE | FLIP_OUT | SLIDE_OUT_UP | SLIDE_OUT_DOWN | SLIDE_OUT_LEFT | SLIDE_OUT_RIGHT | NONE
-      AllowHTMLMessage: true, // default false
-      DisableIcon: true, // default false
-      CustomStyles: {
-          TitleCSS: 'color: #ddd; background: #333; font-size: 20px; padding: 20px',
-          ButtonSectionCSS: 'background: #333',
-          ButtonCSS: 'font-size: 14px;',
-          TextCSS: 'color: #ddd; font-size: 16px; background: #333;',
-          WrapperCSS: 'background: #333;'
+   confirmBoxCoreConfig: {
+      width: '700px',
+      layoutType: DialogLayoutDisplay.DANGER,
+      buttonPosition: 'center', // optional ' center', 'left', 'right'
+      layoutType: DialogLayoutDisplay.SUCCESS, // SUCCESS | INFO | NONE | DANGER | WARNING
+      animationIn: AppearanceAnimation.BOUNCE_IN, // BOUNCE_IN | SWING | ZOOM_IN | ZOOM_IN_ROTATE | ELASTIC | JELLO | FADE_IN | SLIDE_IN_UP | SLIDE_IN_DOWN | SLIDE_IN_LEFT | SLIDE_IN_RIGHT | NONE
+      animationOut: DisappearanceAnimation.BOUNCE_OUT, // BOUNCE_OUT | ZOOM_OUT | ZOOM_OUT_WIND | ZOOM_OUT_ROTATE | FLIP_OUT | SLIDE_OUT_UP | SLIDE_OUT_DOWN | SLIDE_OUT_LEFT | SLIDE_OUT_RIGHT | NONE
+      allowHtmlMessage: true, // default false
+      disableIcon: true, // default false
+      customStyles: {
+          titleCSS: 'color: #ddd; background: #333; font-size: 20px; padding: 20px',
+          buttonSectionCSS: 'background: #333',
+          buttonCSS: 'font-size: 14px;',
+          textCSS: 'color: #ddd; font-size: 16px; background: #333;',
+          wrapperCSS: 'background: #333;'
       }
    },
-   Dispatch: {  // Optional default dispatch object.
-      Title: 'Default title',
-      Message: 'Default message'
+   dispatch: {  // Optional default dispatch object.
+      title: 'Default title',
+      message: 'Default message'
    },
    // optional predefined custom default buttons
-   Buttons     : [
+   buttons     : [
       new ButtonMaker('Ok', 'ok', ButtonLayoutDisplay.PRIMARY),
       new ButtonMaker('Cancel', 'cancel', ButtonLayoutDisplay.SECONDARY)
    ]
 })
 ```
-* ConfirmBoxCoreConfig: [IConfirmBoxCoreConfig](../wiki/Interface:%20IConfirmBoxCoreConfig)
-* Dispatch: [IDispatch](../wiki/Interface:%20IDispatch)
-* Buttons: [IButton](../wiki/Interface:%20IButton)
+* confirmBoxCoreConfig: [IConfirmBoxCoreConfig](../wiki/Interface:%20IConfirmBoxCoreConfig)
+* dispatch: [IDispatch](../wiki/Interface:%20IDispatch)
+* buttons: [IButton](../wiki/Interface:%20IButton)
 * ButtonMaker: [ButtonMaker](../wiki/Class:%20ButtonMaker)
 
 ## Constructors

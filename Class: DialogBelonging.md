@@ -24,20 +24,20 @@ export class DynamicComponent implements OnInit, OnDestroy {
    console.log(this.dialogBelonging);
 
        this.subscriptions.add(
-           this.dialogBelonging.EventsController.onButtonClick$.subscribe((_Button) => {
+           this.dialogBelonging.eventsController.onButtonClick$.subscribe((_Button) => {
            if (_Button.ID === 'ok') {
                // Do some logic and close popup.
-               this.dialogBelonging.EventsController.close();
+               this.dialogBelonging.eventsController.close();
            } else if (_Button.ID === 'cancel') {
                // Do some logic and close popup.
-               this.dialogBelonging.EventsController.close();
+               this.dialogBelonging.eventsController.close();
            }
        })
        );
 
        setTimeout(() => {
            // Close loader after async data is ready.
-           this.dialogBelonging.EventsController.closeLoader();
+           this.dialogBelonging.eventsController.closeLoader();
        }, 1000);
    }
 }
@@ -82,36 +82,36 @@ Overrides: DialogSettings.constructor
 
 ## Properties
 
-### Buttons
+### buttons
 
-• **Buttons**: [*IButton*](../wiki/Interface:%20IButton)[]= []
+• **buttons**: [*IButton*](../wiki/Interface:%20IButton)[]= []
 
-Implementation of: IDialogBelonging.Buttons
+Implementation of: IDialogBelonging.buttons
 
-Inherited from: DialogSettings.Buttons
-
-___
-
-### CustomData
-
-• **CustomData**: CustomData
-
-Implementation of: IDialogBelonging.CustomData
+Inherited from: DialogSettings.buttons
 
 ___
 
-### DialogCoreConfig
+### customData
 
-• **DialogCoreConfig**: [*IDialogCoreConfig*](../wiki/Interface:%20IDialogCoreConfig)
+• **customData**: CustomData= null
 
-Implementation of: IDialogBelonging.DialogCoreConfig
-
-Inherited from: DialogSettings.DialogCoreConfig
+Implementation of: IDialogBelonging.customData
 
 ___
 
-### EventsController
+### dialogCoreConfig
 
-• **EventsController**: [*IDialogEventsController*](../wiki/Interface:%20IDialogEventsController)
+• **dialogCoreConfig**: [*IDialogCoreConfig*](../wiki/Interface:%20IDialogCoreConfig)
 
-Implementation of: IDialogBelonging.EventsController
+Implementation of: IDialogBelonging.dialogCoreConfig
+
+Inherited from: DialogSettings.dialogCoreConfig
+
+___
+
+### eventsController
+
+• **eventsController**: [*IDialogeventsController*](../wiki/Interface:%20IDialogeventsController)
+
+Implementation of: IDialogBelonging.eventsController

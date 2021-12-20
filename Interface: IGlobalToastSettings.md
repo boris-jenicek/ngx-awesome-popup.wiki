@@ -2,8 +2,8 @@
 
 ## Properties
 
-### AllowedNotificationsAtOnce
+### allowedNotificationsAtOnce
 
-• **AllowedNotificationsAtOnce**: *number*
+• **allowedNotificationsAtOnce**: *number*
 
 Number of popups allowed on screen, recommend 3-5

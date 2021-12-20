@@ -2,24 +2,24 @@
 
 ## Properties
 
-### Buttons
+### buttons
 
-• `Optional` **Buttons**: [*IButton*](../wiki/Interface:%20IButton)[]
-
-___
-
-### Dispatch
-
-• `Optional` **Dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
+• `Optional` **buttons**: [*IButton*](../wiki/Interface:%20IButton)[]
 
 ___
 
-### GlobalSettings
+### dispatch
 
-• `Optional` **GlobalSettings**: [*IGlobalToastSettings*](../wiki/Interface:%20IGlobalToastSettings)
+• `Optional` **dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
 
 ___
 
-### ToastCoreConfig
+### globalSettings
 
-• `Optional` **ToastCoreConfig**: [*IToastCoreConfig*](../wiki/Interface:%20IToastCoreConfig)
+• `Optional` **globalSettings**: [*IGlobalToastSettings*](../wiki/Interface:%20IGlobalToastSettings)
+
+___
+
+### toastCoreConfig
+
+• `Optional` **toastCoreConfig**: [*IToastCoreConfig*](../wiki/Interface:%20IToastCoreConfig)

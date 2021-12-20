@@ -17,7 +17,7 @@ newConfirmBox.setDispatch('Are you sure?', 'That action will delete user!');
 
 // Set desired configuration.
 newConfirmBox.setConfig({
-     LayoutType: DialogLayoutDisplay.DANGER
+     layoutType: DialogLayoutDisplay.DANGER
   });
 
 // Set button labels.
@@ -30,7 +30,7 @@ newConfirmBox.openConfirmBox$().subscribe(resp => {
  });
 ```
 * IConfirmBoxCoreConfig: [IConfirmBoxCoreConfig](../wiki/Interface:%20IConfirmBoxCoreConfig)
-* LayoutType: [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
+* layoutType: [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
 * IConfirmBoxPublicResponse: [IConfirmBoxPublicResponse](../wiki/Interface:%20IConfirmBoxPublicResponse)
 
 ## Constructors

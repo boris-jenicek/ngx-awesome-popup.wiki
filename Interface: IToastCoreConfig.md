@@ -2,102 +2,102 @@
 
 ## Properties
 
-### AllowHTMLMessage
+### allowHtmlMessage
 
-• `Optional` **AllowHTMLMessage**: *boolean*
-
-___
-
-### AnimationIn
-
-• `Optional` **AnimationIn**: [*AppearanceAnimation*](../wiki/Enum:%20AppearanceAnimation)
+• `Optional` **allowHtmlMessage**: *boolean*
 
 ___
 
-### AnimationOut
+### animationIn
 
-• `Optional` **AnimationOut**: [*DisappearanceAnimation*](../wiki/Enum:%20DisappearanceAnimation)
+• `Optional` **animationIn**: [*AppearanceAnimation*](../wiki/Enum:%20AppearanceAnimation)
 
 ___
 
-### AutoCloseDelay
+### animationOut
 
-• `Optional` **AutoCloseDelay**: *number*
+• `Optional` **animationOut**: [*DisappearanceAnimation*](../wiki/Enum:%20DisappearanceAnimation)
+
+___
+
+### autoCloseDelay
+
+• `Optional` **autoCloseDelay**: *number*
 
 Expressed in milliseconds
 
 ___
 
-### ButtonPosition
+### buttonPosition
 
-• `Optional` **ButtonPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
+• `Optional` **buttonPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
 
 ___
 
-### ConfirmLabel
+### confirmLabel
 
-• `Optional` **ConfirmLabel**: *string*
+• `Optional` **confirmLabel**: *string*
 
 Default confirm button Label
 
 ___
 
-### CustomStyles
+### customStyles
 
-• `Optional` **CustomStyles**: IToastCustomStyles
+• `Optional` **customStyles**: IToastCustomStyles
 
 ___
 
-### DeclineLabel
+### declineLabel
 
-• `Optional` **DeclineLabel**: *string*
+• `Optional` **declineLabel**: *string*
 
 Default decline button Label
 
 ___
 
-### DisableIcon
+### disableIcon
 
-• `Optional` **DisableIcon**: *boolean*
-
-___
-
-### Dispatch
-
-• `Optional` **Dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
+• `Optional` **disableIcon**: *boolean*
 
 ___
 
-### LayoutType
+### dispatch
 
-• `Optional` **LayoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)
-
-___
-
-### OpenInElementID
-
-• `Optional` **OpenInElementID**: *string*
+• `Optional` **dispatch**: [*IDispatch*](../wiki/Interface:%20IDispatch)
 
 ___
 
-### ProgressBar
+### layoutType
 
-• `Optional` **ProgressBar**: [*ToastProgressBarEnum*](../wiki/Enum:%20ToastProgressBarEnum)
-
-___
-
-### TextPosition
-
-• `Optional` **TextPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
+• `Optional` **layoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)
 
 ___
 
-### ToastPosition
+### openInElementID
 
-• `Optional` **ToastPosition**: [*ToastPositionEnum*](../wiki/Enum:%20ToastPositionEnum)
+• `Optional` **openInElementID**: *string*
 
 ___
 
-### ToastUserViewType
+### progressBar
 
-• `Optional` **ToastUserViewType**: [*ToastUserViewTypeEnum*](../wiki/Enum:%20ToastUserViewTypeEnum)
+• `Optional` **progressBar**: [*ToastProgressBarEnum*](../wiki/Enum:%20ToastProgressBarEnum)
+
+___
+
+### textPosition
+
+• `Optional` **textPosition**: [*VerticalPosition*](../wiki/Home#verticalposition)
+
+___
+
+### toastPosition
+
+• `Optional` **toastPosition**: [*ToastPositionEnum*](../wiki/Enum:%20ToastPositionEnum)
+
+___
+
+### toastUserViewType
+
+• `Optional` **toastUserViewType**: [*ToastUserViewTypeEnum*](../wiki/Enum:%20ToastUserViewTypeEnum)

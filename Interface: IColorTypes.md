@@ -2,48 +2,48 @@
 
 ## Properties
 
-### Danger
+### danger
 
-• `Optional` **Danger**: *string*
-
-___
-
-### Dark
-
-• `Optional` **Dark**: *string*
+• `Optional` **danger**: *string*
 
 ___
 
-### Info
+### dark
 
-• `Optional` **Info**: *string*
-
-___
-
-### Light
-
-• `Optional` **Light**: *string*
+• `Optional` **dark**: *string*
 
 ___
 
-### Primary
+### info
 
-• `Optional` **Primary**: *string*
-
-___
-
-### Secondary
-
-• `Optional` **Secondary**: *string*
+• `Optional` **info**: *string*
 
 ___
 
-### Success
+### light
 
-• `Optional` **Success**: *string*
+• `Optional` **light**: *string*
 
 ___
 
-### Warning
+### primary
 
-• `Optional` **Warning**: *string*
+• `Optional` **primary**: *string*
+
+___
+
+### secondary
+
+• `Optional` **secondary**: *string*
+
+___
+
+### success
+
+• `Optional` **success**: *string*
+
+___
+
+### warning
+
+• `Optional` **warning**: *string*

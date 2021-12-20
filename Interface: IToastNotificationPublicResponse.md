@@ -2,12 +2,12 @@
 
 ## Properties
 
-### ClickedButtonID
+### clickedButtonID
 
-• **ClickedButtonID**: *string*
+• **clickedButtonID**: *string*
 
 ___
 
-### Success
+### success
 
-• **Success**: *boolean*
+• **success**: *boolean*

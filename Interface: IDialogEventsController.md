@@ -1,4 +1,4 @@
-# Interface: IDialogEventsController
+# Interface: IDialogeventsController
 
 ## Methods
 
