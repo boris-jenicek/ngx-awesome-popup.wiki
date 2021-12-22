@@ -68,6 +68,12 @@ ___
 
 ___
 
+### iconStyleClass
+
+• `Optional` **iconStyleClass**: *string*
+
+___
+
 ### layoutType
 
 • `Optional` **layoutType**: [*DialogLayoutDisplay*](../wiki/Enum:%20DialogLayoutDisplay)

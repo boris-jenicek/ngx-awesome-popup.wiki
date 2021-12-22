@@ -1,16 +1,16 @@
 # Class: DialogConfigModule
 
-This is the module that ignites dynamic dialog modal, its purpose is to load any angular component in dialog window.
-Dynamic component means that user can evoke any Angular component in the popup just from typescript. Component view is
-dynamically created with the library engine and there is no need to call any selector in HTML to create component view.
+This is the module that ignites dynamic dialog modal, its purpose is to load any angular component in
+dialog window. Dynamic component means that user can evoke any Angular component in the popup just from typescript. Component view
+is dynamically created with the library engine and there is no need to call any selector in HTML to create component view.
 
-It is crucial for user to add this module in angular.app imports. Below is the example with (optional) default user
-configuration, that is what will be in setup if there is no local config when popup is evoked, that means it can be
-overridden directly when popup is called. That mean it's predefined config, so it doesn't need to be configured each
-time when dialog is evoked. For implementation look: [IDialogUserConfig](../wiki/Interface:%20IDialogUserConfig).
+It is crucial for user to add this module in angular.app imports.
+Below is the example with (optional) default user configuration, that is what will be in setup if there is no
+local config when popup is evoked, that means it can be overridden directly when popup is called.
+That mean it's predefined config, so it doesn't need to be configured each time when dialog is evoked.
+For implementation look: [IDialogUserConfig](../wiki/Interface:%20IDialogUserConfig).
 
 Example:
-
 ```typescript
 // app.module imports:
 DialogConfigModule.forRoot({
@@ -46,30 +46,28 @@ DialogConfigModule.forRoot({
     ],
 })
 ```
-
-- dialogCoreConfig.layoutType: [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
-- ButtonLayoutDisplay: [ButtonLayoutDisplay](../wiki/Enum:%20ButtonLayoutDisplay)
-- ButtonMaker: [ButtonMaker](../wiki/Class:%20ButtonMaker)
+* dialogCoreConfig.layoutType: [DialogLayoutDisplay](../wiki/Enum:%20DialogLayoutDisplay)
+* ButtonLayoutDisplay: [ButtonLayoutDisplay](../wiki/Enum:%20ButtonLayoutDisplay)
+* ButtonMaker: [ButtonMaker](../wiki/Class:%20ButtonMaker)
 
 ## Constructors
 
 ### constructor
 
-\+ **new DialogConfigModule**(): [_DialogConfigModule_](../wiki/Class:%20DialogConfigModule)
+\+ **new DialogConfigModule**(): [*DialogConfigModule*](../wiki/Class:%20DialogConfigModule)
 
-**Returns:** [_DialogConfigModule_](../wiki/Class:%20DialogConfigModule)
+**Returns:** [*DialogConfigModule*](../wiki/Class:%20DialogConfigModule)
 
 ## Methods
 
 ### forRoot
 
-▸ `Static`**forRoot**(`dialogConfig?`: [_IDialogUserConfig_](../wiki/Interface:%20IDialogUserConfig)): _
-ModuleWithProviders_<[_DialogConfigModule_](../wiki/Class:%20DialogConfigModule)\>
+▸ `Static`**forRoot**(`dialogConfig?`: [*IDialogUserConfig*](../wiki/Interface:%20IDialogUserConfig)): *ModuleWithProviders*<[*DialogConfigModule*](../wiki/Class:%20DialogConfigModule)\>
 
 #### Parameters:
 
-| Name            | Type                                                          |
-| :-------------- | :------------------------------------------------------------ |
-| `dialogConfig?` | [_IDialogUserConfig_](../wiki/Interface:%20IDialogUserConfig) |
+| Name | Type |
+| :------ | :------ |
+| `dialogConfig?` | [*IDialogUserConfig*](../wiki/Interface:%20IDialogUserConfig) |
 
-**Returns:** _ModuleWithProviders_<[_DialogConfigModule_](../wiki/Class:%20DialogConfigModule)\>
+**Returns:** *ModuleWithProviders*<[*DialogConfigModule*](../wiki/Class:%20DialogConfigModule)\>

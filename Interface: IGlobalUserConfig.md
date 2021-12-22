@@ -14,7 +14,9 @@ const colorList = {
            warning  : '#ffc107',
            danger   : '#e46464',
            light    : '#fbfbfb',
-           dark     : '#343a40'
+           dark     : '#343a40',
+           customOne  : '#34fa40',
+           customTwo  : '#343f40',
           }
        }
 ```

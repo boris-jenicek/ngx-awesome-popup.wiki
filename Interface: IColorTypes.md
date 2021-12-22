@@ -2,6 +2,36 @@
 
 ## Properties
 
+### customFive
+
+• `Optional` **customFive**: *string*
+
+___
+
+### customFour
+
+• `Optional` **customFour**: *string*
+
+___
+
+### customOne
+
+• `Optional` **customOne**: *string*
+
+___
+
+### customThree
+
+• `Optional` **customThree**: *string*
+
+___
+
+### customTwo
+
+• `Optional` **customTwo**: *string*
+
+___
+
 ### danger
 
 • `Optional` **danger**: *string*
